@@ -1,0 +1,1 @@
+When you enter a web address you are sending a **request** to a far away server and it sends you back information (source code) which a browser then translates into a easily readable format.
