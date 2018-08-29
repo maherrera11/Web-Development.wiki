@@ -6,5 +6,5 @@ Major internet hubs that direct packets:
 * One Wilshire, Los Angeles
 
 Cables through which packets travel:
-*https://www.submarinecablemap.com/ 
+* https://www.submarinecablemap.com/ 
 * http://atlas-test.wail.wisc.edu/InternetAtlasLimited/
